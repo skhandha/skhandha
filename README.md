@@ -8,6 +8,7 @@ I build products at the intersection of customer needs, platform capabilities, a
 
 | Project | What it demonstrates | Build walkthrough |
 |---|---|---|
+| [RealEstatePro — Live Demo](https://realestatepro-demo.onrender.com) | Interactive real-estate workflow app: lead qualification, listing drafts, chat and content generation (simulated AI) | [Try it](https://realestatepro-demo.onrender.com) |
 | [AI Document Assistant](https://github.com/skhandha/rag-document-assistant) | RAG ingestion, retrieval and conversational memory | [Video](https://www.youtube.com/watch?v=hCyCrcHvV80) |
 | [Outbound Voice Agent](https://github.com/skhandha/outbound-voice-workflow) | Voice call orchestration and structured outcome synchronization | [Video](https://www.youtube.com/watch?v=-3em3ErCsj4) |
 | [AI Calendar Assistant](https://github.com/skhandha/calendar-tool-agent) | Tool-calling agent for calendar search and event creation | [Video](https://www.youtube.com/watch?v=BYhjeSyPYxU) |
